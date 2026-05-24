@@ -1,0 +1,536 @@
+/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/EcoRisk_AI_Atlas.py:2564: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/EcoRisk_AI_Atlas.py:2583: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("shutdown")
+INFO:     Started server process [37110]
+INFO:     Waiting for application startup.
+2026-05-24 21:16:45,654 INFO DB pool open (min=5 max=50). LiteLLM cache: /Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/exports/litellm_cache
+2026-05-24 21:16:45,684 INFO Seeded 58 new AOIs into mart.aoi_catalog
+2026-05-24 21:16:45,851 INFO Materialized views refreshed
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8020 (Press CTRL+C to quit)
+2026-05-24 21:17:06,656 WARNING EONET: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:55156 - "GET /api/natural-events HTTP/1.1" 200 OK
+2026-05-24 21:17:06,929 WARNING AQ API: <urlopen error [Errno 54] Connection reset by peer>
+2026-05-24 21:17:06,930 WARNING Weather API: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:55153 - "GET /api/air-quality?aoi_id=almaty_city HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:55154 - "GET /api/weather?aoi_id=almaty_city HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:55155 - "GET /api/earthquakes?days=14&min_magnitude=3.0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55172 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55172 - "GET /assets/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55173 - "GET /assets/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55173 - "GET /api/aois HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55172 - "GET /api/grid?aoi_id=almaty_city&min_score=0&max_score=100&limit=20000 HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/protocols/http/httptools_impl.py", line 421, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 56, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/applications.py", line 1159, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/cors.py", line 88, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/EcoRisk_AI_Atlas.py", line 2808, in grid
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        f"SELECT cell_id,aoi_id,risk_score,risk_class,road_risk,industrial_risk,"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        params,
+        ^^^^^^^
+    ).fetchall()
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/psycopg/connection.py", line 300, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedColumn: column "dominant_factor" does not exist
+LINE 1: ...sk,landfill_risk,sensitive_exposure,green_deficit,dominant_f...
+                                                             ^
+INFO:     127.0.0.1:55175 - "GET /api/layers/major_roads?aoi_id=almaty_city&limit=5000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55177 - "GET /api/layers/landfill_sites?aoi_id=almaty_city&limit=2000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55179 - "GET /api/layers/green_spaces?aoi_id=almaty_city&limit=6000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55176 - "GET /api/layers/industrial_sites?aoi_id=almaty_city&limit=2000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55178 - "GET /api/layers/sensitive_places?aoi_id=almaty_city&limit=3000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55173 - "GET /api/summary?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55175 - "GET /api/priority-zones?aoi_id=almaty_city&limit=1000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55213 - "GET /api/grid?aoi_id=astana&min_score=0&max_score=100&limit=20000 HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/protocols/http/httptools_impl.py", line 421, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 56, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/applications.py", line 1159, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/cors.py", line 88, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/EcoRisk_AI_Atlas.py", line 2808, in grid
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        f"SELECT cell_id,aoi_id,risk_score,risk_class,road_risk,industrial_risk,"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        params,
+        ^^^^^^^
+    ).fetchall()
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/psycopg/connection.py", line 300, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedColumn: column "dominant_factor" does not exist
+LINE 1: ...sk,landfill_risk,sensitive_exposure,green_deficit,dominant_f...
+                                                             ^
+INFO:     127.0.0.1:55215 - "GET /api/layers/industrial_sites?aoi_id=astana&limit=2000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55214 - "GET /api/layers/major_roads?aoi_id=astana&limit=5000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55217 - "GET /api/layers/sensitive_places?aoi_id=astana&limit=3000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55218 - "GET /api/layers/green_spaces?aoi_id=astana&limit=6000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55215 - "GET /api/priority-zones?aoi_id=astana&limit=1000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55216 - "GET /api/layers/landfill_sites?aoi_id=astana&limit=2000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55212 - "GET /api/summary?aoi_id=astana HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55241 - "GET /api/national-grid HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55245 - "GET /api/grid?aoi_id=kyzylorda_city&min_score=0&max_score=100&limit=20000 HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/protocols/http/httptools_impl.py", line 421, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 56, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/applications.py", line 1159, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/cors.py", line 88, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/EcoRisk_AI_Atlas.py", line 2808, in grid
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        f"SELECT cell_id,aoi_id,risk_score,risk_class,road_risk,industrial_risk,"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        params,
+        ^^^^^^^
+    ).fetchall()
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/psycopg/connection.py", line 300, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedColumn: column "dominant_factor" does not exist
+LINE 1: ...sk,landfill_risk,sensitive_exposure,green_deficit,dominant_f...
+                                                             ^
+INFO:     127.0.0.1:55246 - "GET /api/layers/major_roads?aoi_id=kyzylorda_city&limit=5000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55248 - "GET /api/layers/landfill_sites?aoi_id=kyzylorda_city&limit=2000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55247 - "GET /api/layers/industrial_sites?aoi_id=kyzylorda_city&limit=2000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55249 - "GET /api/layers/sensitive_places?aoi_id=kyzylorda_city&limit=3000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55250 - "GET /api/layers/green_spaces?aoi_id=kyzylorda_city&limit=6000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55246 - "GET /api/priority-zones?aoi_id=kyzylorda_city&limit=1000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55244 - "GET /api/summary?aoi_id=kyzylorda_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55279 - "GET /api/earthquakes?days=14&min_magnitude=3.0 HTTP/1.1" 200 OK
+2026-05-24 21:18:11,501 WARNING EONET: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:55280 - "GET /api/natural-events HTTP/1.1" 200 OK
+2026-05-24 21:18:19,240 WARNING AQ API: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:55277 - "GET /api/air-quality?aoi_id=almaty_city HTTP/1.1" 503 Service Unavailable
+2026-05-24 21:18:19,255 WARNING Weather API: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:55278 - "GET /api/weather?aoi_id=almaty_city HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:55297 - "GET /api/summary?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55299 - "GET /api/layers/major_roads?aoi_id=almaty_city&limit=5000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55300 - "GET /api/layers/industrial_sites?aoi_id=almaty_city&limit=2000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55301 - "GET /api/layers/landfill_sites?aoi_id=almaty_city&limit=2000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55302 - "GET /api/layers/sensitive_places?aoi_id=almaty_city&limit=3000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55298 - "GET /api/grid?aoi_id=almaty_city&min_score=0&max_score=100&limit=20000 HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/protocols/http/httptools_impl.py", line 421, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 56, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/applications.py", line 1159, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/cors.py", line 88, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/EcoRisk_AI_Atlas.py", line 2808, in grid
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        f"SELECT cell_id,aoi_id,risk_score,risk_class,road_risk,industrial_risk,"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        params,
+        ^^^^^^^
+    ).fetchall()
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/psycopg/connection.py", line 300, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedColumn: column "dominant_factor" does not exist
+LINE 1: ...sk,landfill_risk,sensitive_exposure,green_deficit,dominant_f...
+                                                             ^
+INFO:     127.0.0.1:55297 - "GET /api/layers/green_spaces?aoi_id=almaty_city&limit=6000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55299 - "GET /api/priority-zones?aoi_id=almaty_city&limit=1000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55593 - "GET /api/summary?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55594 - "GET /api/grid?aoi_id=almaty_city HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/protocols/http/httptools_impl.py", line 421, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 56, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/applications.py", line 1159, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/cors.py", line 88, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/starlette/concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/EcoRisk_AI_Atlas.py", line 2808, in grid
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        f"SELECT cell_id,aoi_id,risk_score,risk_class,road_risk,industrial_risk,"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        params,
+        ^^^^^^^
+    ).fetchall()
+    ^
+  File "/Users/dulatnurlanuly/Downloads/ecorisk-ai-atlas/.venv/lib/python3.14/site-packages/psycopg/connection.py", line 300, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedColumn: column "dominant_factor" does not exist
+LINE 1: ...sk,landfill_risk,sensitive_exposure,green_deficit,dominant_f...
+                                                             ^
+2026-05-24 21:19:47,268 WARNING Weather API: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:55595 - "GET /api/weather?aoi_id=almaty_city HTTP/1.1" 503 Service Unavailable
+2026-05-24 21:19:48,428 WARNING AQ API: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:55601 - "GET /api/air-quality?aoi_id=almaty_city HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:55630 - "GET /api/layers/major_roads?aoi_id=almaty_city&limit=5000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55631 - "GET /api/layers/industrial_sites?aoi_id=almaty_city&limit=2000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/alerts?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55633 - "GET /api/aois HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55634 - "HEAD /api/summary?aoi_id=almaty_city HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:55678 - "GET /api/aois HTTP/1.1" 200 OK
+2026-05-24 21:23:45,033 WARNING AQ API: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:56382 - "GET /api/air-quality?aoi_id=astana HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:56384 - "GET /api/earthquakes?days=14&min_magnitude=3.0 HTTP/1.1" 200 OK
+2026-05-24 21:23:45,726 WARNING Weather API: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:56383 - "GET /api/weather?aoi_id=astana HTTP/1.1" 503 Service Unavailable
+2026-05-24 21:23:46,064 WARNING EONET: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:56385 - "GET /api/natural-events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56750 - "GET /api/earthquakes?days=14&min_magnitude=3.0 HTTP/1.1" 200 OK
+2026-05-24 21:25:25,054 WARNING EONET: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:56751 - "GET /api/natural-events HTTP/1.1" 200 OK
+2026-05-24 21:25:25,182 WARNING AQ API: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:56748 - "GET /api/air-quality?aoi_id=almaty_city HTTP/1.1" 503 Service Unavailable
+2026-05-24 21:25:25,849 WARNING Weather API: <urlopen error [Errno 54] Connection reset by peer>
+INFO:     127.0.0.1:56749 - "GET /api/weather?aoi_id=almaty_city HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:57045 - "GET /api/earthquakes?days=14&min_magnitude=3.0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57043 - "GET /api/air-quality?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57044 - "GET /api/weather?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57046 - "GET /api/natural-events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57052 - "GET /api/air-quality?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57054 - "GET /api/earthquakes?days=14&min_magnitude=3.0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57053 - "GET /api/weather?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57055 - "GET /api/natural-events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57056 - "GET /api/flood?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57068 - "GET /api/air-quality?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57069 - "GET /api/weather?aoi_id=almaty_city HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57070 - "GET /api/earthquakes?days=14&min_magnitude=3.0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57071 - "GET /api/natural-events HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-24 21:29:19,408 INFO DB pool closed
+INFO:     Application shutdown complete.
+INFO:     Finished server process [37110]

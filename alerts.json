@@ -1,0 +1,16 @@
+[
+  {
+    "id": "4B9AAB58",
+    "submitted_at": "2026-05-23T18:52:52.831980+00:00",
+    "aoi_id": "almaty_city",
+    "lat": 43.25,
+    "lon": 76.95,
+    "description": "Illegal dump burning waste near residential area, strong chemical smell",
+    "contact": "",
+    "severity": "high",
+    "category": "fire",
+    "action": "Dispatch fire services and environmental inspectors immediately to extinguish the burning waste and evacuate or warn nearby residents about toxic fumes.",
+    "urgent": true,
+    "status": "open"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-05-23T15:30:58.992527+00:00",
+  "sources": [
+    {
+      "id": "geofabrik_osm_pbf",
+      "path": "geofabrik/kazakhstan-latest.osm.pbf",
+      "url": "https://download.geofabrik.de/asia/kazakhstan-latest.osm.pbf",
+      "purpose": "Daily OpenStreetMap Kazakhstan extract for precise offline processing.",
+      "license": "OpenStreetMap ODbL",
+      "exists": true,
+      "size_bytes": 216499554,
+      "sha256": "73802e9c5f9299d3db979f36fbb7015596ca5a1007e275fa482f3f7bf33add96"
+    },
+    {
+      "id": "geofabrik_qgis_gpkg",
+      "path": "geofabrik/kazakhstan-latest-free.gpkg.zip",
+      "url": "https://download.geofabrik.de/asia/kazakhstan-latest-free.gpkg.zip",
+      "purpose": "QGIS-ready Kazakhstan OSM layers.",
+      "license": "OpenStreetMap ODbL",
+      "exists": true,
+      "size_bytes": 491388085,
+      "sha256": "da0eb30d798893a7e6c1f00564b6586d55858131ed6ad172dce9645167f93e15"
+    },
+    {
+      "id": "overture_places",
+      "path": "overture/kazakhstan_places.geoparquet",
+      "url": "https://docs.overturemaps.org/guides/places/",
+      "purpose": "Free POI/business/place data to replace paid directory APIs.",
+      "license": "Overture dataset licenses vary by source; see Overture metadata.",
+      "exists": true,
+      "size_bytes": 42762441,
+      "sha256": "7b2cd348d35f392642b205a037db137df0749e2d5c58019866073e1bfd9c3557"
+    },
+    {
+      "id": "overture_buildings",
+      "path": "overture/kazakhstan_buildings.geoparquet",
+      "url": "https://docs.overturemaps.org/getting-data/",
+      "purpose": "Free building footprints for exposure and urban density analysis.",
+      "license": "Overture dataset licenses vary by source; see Overture metadata.",
+      "exists": true,
+      "size_bytes": 4646950216,
+      "sha256": "1190b977da37e772310c558160b3add4af9f84c7522867f6caea799ccf1b2591"
+    }
+  ]
+}
